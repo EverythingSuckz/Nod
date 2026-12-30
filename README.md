@@ -1,6 +1,6 @@
 <p align="center"><img src="installer/logo.png" width="96" alt=""></p>
 <h1 align="center">Nod</h1>
-<p align="center">Sign every commit, and only when you say yes, on your PC or on your phone.</p>
+<p align="center"><b>Your agent writes the code. You give the nod.</b><br>Sign every commit on your PC or your phone, and only when you say yes.</p>
 <p align="center">
   <img src="assets/prompt.png" width="480" align="middle" alt="Nod on the PC, showing a commit with Approve and Deny">&nbsp;&nbsp;
   <img src="assets/phone.png" width="285" align="middle" alt="The same commit on the phone, in a card over the home screen">
@@ -14,6 +14,10 @@ Say no, or nothing, and there is no commit.
   cannot be copied out.
 - **No account, no server.** What travels between PC and phone is sealed.
 - **Verified on GitHub**, whichever device said yes.
+
+**Coming from GPG?** Same git commands, same Verified badge. But GPG remembers
+your passphrase, so for a while any program can sign as you. Nod asks you
+instead. Someone has to say yes, so it is not for servers.
 
 ## Download
 
