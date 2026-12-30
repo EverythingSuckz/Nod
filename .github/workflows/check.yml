@@ -3,7 +3,9 @@ name: Check
 on:
   push:
     branches: [main]
+    paths-ignore: ["**.md", "LICENSE-*", "assets/**", "installer/**", "scripts/**"]
   pull_request:
+    paths-ignore: ["**.md", "LICENSE-*", "assets/**", "installer/**", "scripts/**"]
   workflow_call:
 
 permissions:
