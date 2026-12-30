@@ -15,9 +15,10 @@ Say no, or nothing, and there is no commit.
 - **No account, no server.** What travels between PC and phone is sealed.
 - **Verified on GitHub**, whichever device said yes.
 
-**Coming from GPG?** Same git commands, same Verified badge. But GPG remembers
-your passphrase, so for a while any program can sign as you. Nod asks you
-instead. Someone has to say yes, so it is not for servers.
+> [!NOTE]
+> **Coming from GPG?** Same git commands, same Verified badge. But GPG remembers
+> your passphrase, so for a while any program can sign as you. Nod asks you
+> instead. Someone has to say yes, so it is not for servers.
 
 ## Download
 
