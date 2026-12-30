@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+PackageIdentifier: Wrench.Nod
+PackageVersion: {VERSION}
+PackageLocale: en-US
+Publisher: Wrench
+PackageName: Nod
+License: MIT OR Apache-2.0
+ShortDescription: Sign every git commit, and only when you say yes, on your PC or on your phone.
+Description: |-
+  Nod puts itself between git and your signature. When anything on your PC wants to commit, your PC
+  and your phone both show the commit. Approve with Windows Hello or with your fingerprint, and the
+  commit is signed. Say no, or nothing, and there is no commit.
+Moniker: nod
+Tags:
+- commit-signing
+- git
+- security
+- ssh
+- windows-hello
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

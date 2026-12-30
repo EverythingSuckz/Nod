@@ -1,0 +1,687 @@
+{
+  "bip340": [
+    {
+      "aux": "0000000000000000000000000000000000000000000000000000000000000000",
+      "message": "0000000000000000000000000000000000000000000000000000000000000000",
+      "public": "f9308a019258c31049344f85f89d5229b531c845836f99b08601f113bce036f9",
+      "secret": "0000000000000000000000000000000000000000000000000000000000000003",
+      "signature": "e907831f80848d1069a5371b402410364bdf1c5f8307b0084c55f1ce2dca821525f66a4a85ea8b71e482a74f382d2ce5ebeee8fdb2172f477df4900d310536c0"
+    },
+    {
+      "aux": "0000000000000000000000000000000000000000000000000000000000000001",
+      "message": "243f6a8885a308d313198a2e03707344a4093822299f31d0082efa98ec4e6c89",
+      "public": "dff1d77f2a671c5f36183726db2341be58feae1da2deced843240f7b502ba659",
+      "secret": "b7e151628aed2a6abf7158809cf4f3c762e7160f38b4da56a784d9045190cfef",
+      "signature": "6896bd60eeae296db48a229ff71dfe071bde413e6d43f917dc8dcf8c78de33418906d11ac976abccb20b091292bff4ea897efcb639ea871cfa95f6de339e4b0a"
+    },
+    {
+      "aux": "c87aa53824b4d7ae2eb035a2b5bbbccc080e76cdc6d1692c4b0b62d798e6d906",
+      "message": "7e2d58d8b3bcdf1abadec7829054f90dda9805aab56c77333024b9d0a508b75c",
+      "public": "dd308afec5777e13121fa72b9cc1b7cc0139715309b086c960e18fd969774eb8",
+      "secret": "c90fdaa22168c234c4c6628b80dc1cd129024e088a67cc74020bbea63b14e5c9",
+      "signature": "5831aaeed7b44bb74e5eab94ba9d4294c49bcf2a60728d8b4c200f50dd313c1bab745879a5ad954a72c45a91c3a51d3c7adea98d82f8481e0e1e03674a6f3fb7"
+    },
+    {
+      "aux": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "message": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "public": "25d1dff95105f5253c4022f628a996ad3a0d95fbf21d468a1b33f8c160d8f517",
+      "secret": "0b432b2677937381aef05bb02a66ecd012773062cf3fa2549e44f58ed2401710",
+      "signature": "7eb0509757e246f19449885651611cb965ecc1a187dd51b64fda1edc9637d5ec97582b9cb13db3933705b32ba982af5af25fd78881ebb32771fc5922efc66ea3"
+    }
+  ],
+  "chains": [
+    {
+      "makes_sense": true,
+      "offer": {
+        "kind": "run",
+        "step": 0,
+        "total": 25
+      },
+      "opened": 24,
+      "start": 1000,
+      "steps": [
+        {
+          "allowed": true,
+          "at": 1010,
+          "id": "cccccccccccccccccccccccccccccccccccccccc",
+          "left": 23,
+          "parent": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        {
+          "allowed": true,
+          "at": 1039,
+          "id": "dddddddddddddddddddddddddddddddddddddddd",
+          "left": 22,
+          "parent": "cccccccccccccccccccccccccccccccccccccccc"
+        },
+        {
+          "allowed": false,
+          "at": 1040,
+          "id": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "left": 22,
+          "parent": "0000000000000000000000000000000000000000"
+        },
+        {
+          "allowed": false,
+          "at": 1070,
+          "id": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "left": 22,
+          "parent": "dddddddddddddddddddddddddddddddddddddddd"
+        }
+      ]
+    },
+    {
+      "makes_sense": true,
+      "offer": {
+        "kind": "run",
+        "step": 0,
+        "total": 25
+      },
+      "opened": 24,
+      "start": 1000,
+      "steps": [
+        {
+          "allowed": true,
+          "at": 1029,
+          "id": "cccccccccccccccccccccccccccccccccccccccc",
+          "left": 23,
+          "parent": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        {
+          "allowed": true,
+          "at": 1058,
+          "id": "dddddddddddddddddddddddddddddddddddddddd",
+          "left": 22,
+          "parent": "cccccccccccccccccccccccccccccccccccccccc"
+        },
+        {
+          "allowed": false,
+          "at": 1088,
+          "id": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "left": 22,
+          "parent": "dddddddddddddddddddddddddddddddddddddddd"
+        }
+      ]
+    },
+    {
+      "makes_sense": true,
+      "offer": {
+        "kind": "rebase",
+        "step": 1,
+        "total": 3
+      },
+      "opened": 5,
+      "start": 1000,
+      "steps": [
+        {
+          "allowed": true,
+          "at": 1400,
+          "id": "cccccccccccccccccccccccccccccccccccccccc",
+          "left": 4,
+          "parent": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        {
+          "allowed": true,
+          "at": 1800,
+          "id": "dddddddddddddddddddddddddddddddddddddddd",
+          "left": 3,
+          "parent": "cccccccccccccccccccccccccccccccccccccccc"
+        },
+        {
+          "allowed": true,
+          "at": 1850,
+          "id": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "left": 2,
+          "parent": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        {
+          "allowed": true,
+          "at": 1899,
+          "id": "ffffffffffffffffffffffffffffffffffffffff",
+          "left": 1,
+          "parent": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "allowed": true,
+          "at": 1899,
+          "id": "1111111111111111111111111111111111111111",
+          "left": 0,
+          "parent": "ffffffffffffffffffffffffffffffffffffffff"
+        }
+      ]
+    },
+    {
+      "makes_sense": true,
+      "offer": {
+        "kind": "rebase",
+        "step": 1,
+        "total": 2
+      },
+      "opened": 4,
+      "start": 1000,
+      "steps": [
+        {
+          "allowed": true,
+          "at": 1010,
+          "id": "cccccccccccccccccccccccccccccccccccccccc",
+          "left": 3,
+          "parent": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        {
+          "allowed": true,
+          "at": 1020,
+          "id": "dddddddddddddddddddddddddddddddddddddddd",
+          "left": 2,
+          "parent": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        {
+          "allowed": false,
+          "at": 1900,
+          "id": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "left": 2,
+          "parent": "dddddddddddddddddddddddddddddddddddddddd"
+        }
+      ]
+    },
+    {
+      "makes_sense": false,
+      "offer": {
+        "kind": "rebase",
+        "step": 3,
+        "total": 2
+      },
+      "opened": 2,
+      "start": 1000,
+      "steps": []
+    },
+    {
+      "makes_sense": true,
+      "offer": {
+        "kind": "rebase",
+        "step": 1,
+        "total": 500
+      },
+      "opened": 49,
+      "start": 1000,
+      "steps": [
+        {
+          "allowed": true,
+          "at": 1001,
+          "id": "cccccccccccccccccccccccccccccccccccccccc",
+          "left": 48,
+          "parent": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        }
+      ]
+    },
+    {
+      "makes_sense": false,
+      "offer": {
+        "kind": "run",
+        "step": 1,
+        "total": 25
+      },
+      "opened": 24,
+      "start": 1000,
+      "steps": []
+    },
+    {
+      "makes_sense": true,
+      "offer": {
+        "kind": "run",
+        "step": 0,
+        "total": 900
+      },
+      "opened": 24,
+      "start": 1000,
+      "steps": [
+        {
+          "allowed": true,
+          "at": 1001,
+          "id": "cccccccccccccccccccccccccccccccccccccccc",
+          "left": 23,
+          "parent": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        }
+      ]
+    }
+  ],
+  "frames": {
+    "to_pc": [
+      "AGF7InQiOiJzZWVuIiwiaWQiOiJBUUVCQVFFQkFRRUJBUUVCQVFFQkFRIiwibGlzdGVuIjoiQXdNREF3TURBd01EQXdNREF3TURBd01EQXdNREF3TURBd01EQXdNREF3TSJ9",
+      "AG17InQiOiJzZWVuIiwiaWQiOiJBUUVCQVFFQkFRRUJBUUVCQVFFQkFRIiwibGlzdGVuIjoiQXdNREF3TURBd01EQXdNREF3TURBd01EQXdNREF3TURBd01EQXdNREF3TSIsIndhbnQiOnRydWV9",
+      "AFF7InQiOiJhbnN3ZXIiLCJpZCI6IkFRRUJBUUVCQVFFQkFRRUJBUUVCQVEiLCJ5ZXMiOnRydWUsImtleSI6InNpZ24iLCJiYXRjaCI6dHJ1ZX0EBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQE",
+      "AEV7InQiOiJhbnN3ZXIiLCJpZCI6IkFRRUJBUUVCQVFFQkFRRUJBUUVCQVEiLCJ5ZXMiOnRydWUsImtleSI6ImJhdGNoIn0EBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQE",
+      "AEV7InQiOiJhbnN3ZXIiLCJpZCI6IkFRRUJBUUVCQVFFQkFRRUJBUUVCQVEiLCJ5ZXMiOmZhbHNlLCJrZXkiOiJzaWduIn0",
+      "AFZ7InQiOiJhbnN3ZXIiLCJpZCI6IkFRRUJBUUVCQVFFQkFRRUJBUUVCQVEiLCJ5ZXMiOmZhbHNlLCJrZXkiOiJzaWduIiwid2h5IjoiU3BsaXQgaXQifQ",
+      "ANB7InQiOiJjYXJkIiwiYXQiOjE3NjY0ODAwMDAsInB1c2giOnsidSI6Imh0dHBzOi8vcHVzaC5leGFtcGxlLmNvbS93cHVzaC92Mi9hYmM_eD0xIiwiayI6IkJIRTEta19aT2duYzZZdV9hQnRMX1BVT2ZBMWpWT1lxLXd2X0tqUXBZWGhsN1V3ZkF0MjVBajdsYWxWLVVWMXFuY1pzRWZJZ2xnM2xsRE5OOVloM1p5USIsImEiOiJCUVVGQlFVRkJRVUZCUVVGQlFVRkJRIn19",
+      "ACB7InQiOiJ1bmxpbmtlZCIsImF0IjoxNzY2NDgwMDAwfQ"
+    ],
+    "to_phone": [
+      "ADh7InQiOiJsaW5rZWQiLCJwYyI6IkRlc2sgUEMiLCJyZWxheXMiOlsid3NzOi8vbm9zLmxvbCJdfQ",
+      "AqB7InQiOiJyZXF1ZXN0IiwiaWQiOiJBUUVCQVFFQkFRRUJBUUVCQVFFQkFRIiwiYXQiOjE3NjY0ODAwMDAsInR0bCI6MTIwLCJwYyI6IkRlc2sgUEMiLCJieSI6ImNsYXVkZS5leGUiLCJyZXBvIjoibm9kIiwiYnJhbmNoIjoibWFpbiIsImZpbGVzIjpbInNyYy9hLnJzIiwibmHDr3ZlIFwicXVvdGVkXCIudHh0Il0sImxpbmVzIjpbWzEyLDBdLFsxMDgsN11dLCJjaGFuZ2VkIjpbNCwxMjAsN10sImJhcmUiOnRydWUsInNlY3JldCI6eyJmaWxlIjoiY29uZmlnLy5lbnYiLCJjb3VudCI6Mn0sIndvcmtmbG93Ijp7ImZpbGUiOiIuZ2l0aHViL3dvcmtmbG93cy9yZWxlYXNlLnltbCIsImNvdW50IjoxfSwicmVwbHkiOiJBZ0lDQWdJQ0FnSUNBZ0lDQWdJQ0FnSUNBZ0lDQWdJQ0FnSUNBZ0lDQWdJIiwibW96Ijp7InUiOiJodHRwczovL3B1c2guZXhhbXBsZS5jb20vd3B1c2gvdjIvYWJjP3g9MSIsImsiOiJCSEUxLWtfWk9nbmM2WXVfYUJ0TF9QVU9mQTFqVk9ZcS13dl9LalFwWVhobDdVd2ZBdDI1QWo3bGFsVi1VVjFxbmNac0VmSWdsZzNsbEROTjlZaDNaeVEiLCJhIjoiQlFVRkJRVUZCUVVGQlFVRkJRVUZCUSJ9LCJyZWxheXMiOlsibm9zLmxvbCIsIndzOi8vMTI3LjAuMC4xOjcwMDAiXSwib2ZmZXIiOnsia2luZCI6InJlYmFzZSIsInN0ZXAiOjIsInRvdGFsIjo5fSwidGVzdCI6dHJ1ZX10aGUgY29tbWl0",
+      "AKN7InQiOiJyZXF1ZXN0IiwiaWQiOiJBUUVCQVFFQkFRRUJBUUVCQVFFQkFRIiwiYXQiOjE3NjY0ODAwMDAsInR0bCI6MTIwLCJwYyI6IkRlc2sgUEMiLCJyZXBseSI6IkFnSUNBZ0lDQWdJQ0FnSUNBZ0lDQWdJQ0FnSUNBZ0lDQWdJQ0FnSUNBZ0kiLCJyZWxheXMiOltdLCJiaWciOnRydWV9",
+      "ACx7InQiOiJvYmplY3QiLCJpZCI6IkFRRUJBUUVCQVFFQkFRRUJBUUVCQVEifWEgbG9uZyBjb21taXQ",
+      "AHJ7InQiOiJvYmplY3QiLCJpZCI6IkFRRUJBUUVCQVFFQkFRRUJBUUVCQVEiLCJmaWxlcyI6WyJzcmMvYS5ycyIsIm5hw692ZSBcInF1b3RlZFwiLnR4dCJdLCJsaW5lcyI6W1sxMiwwXSxbMTA4LDddXX1hIGNvbW1pdA",
+      "ADt7InQiOiJkb25lIiwiaWQiOiJBUUVCQVFFQkFRRUJBUUVCQVFFQkFRIiwiaG93IjoicmVjZWl2ZWQifQ",
+      "ADx7InQiOiJkb25lIiwiaWQiOiJBUUVCQVFFQkFRRUJBUUVCQVFFQkFRIiwiaG93IjoiZWxzZXdoZXJlIn0",
+      "ADl7InQiOiJkb25lIiwiaWQiOiJBUUVCQVFFQkFRRUJBUUVCQVFFQkFRIiwiaG93IjoiZGVuaWVkIn0",
+      "ADd7InQiOiJkb25lIiwiaWQiOiJBUUVCQVFFQkFRRUJBUUVCQVFFQkFRIiwiaG93IjoiZ29uZSJ9",
+      "ABB7InQiOiJ1bmxpbmtlZCJ9"
+    ]
+  },
+  "hpke": [
+    {
+      "aad": "436f756e742d30",
+      "base_nonce": "b595dc6b2d7e2ed23af529b1",
+      "ct": "90c4deb5b75318530194e4bb62f890b019b1397bbf9d0d6eb918890e1fb2be1ac2603193b60a49c2126b75d0eb",
+      "enc": "04305d35563527bce037773d79a13deabed0e8e7cde61eecee403496959e89e4d0ca701726696d1485137ccb5341b3c1c7aaee90a4a02449725e744b1193b53b5f",
+      "info": "4f6465206f6e2061204772656369616e2055726e",
+      "key": "55d9eb9d26911d4c514a990fa8d57048",
+      "mode": 1,
+      "pkEm": "04305d35563527bce037773d79a13deabed0e8e7cde61eecee403496959e89e4d0ca701726696d1485137ccb5341b3c1c7aaee90a4a02449725e744b1193b53b5f",
+      "pkRm": "040d97419ae99f13007a93996648b2674e5260a8ebd2b822e84899cd52d87446ea394ca76223b76639eccdf00e1967db10ade37db4e7db476261fcc8df97c5ffd1",
+      "pkSm": null,
+      "psk": "0247fd33b913760fa1fa51e1892d9f307fbe65eb171e8132c2af18555a738b82",
+      "psk_id": "456e6e796e20447572696e206172616e204d6f726961",
+      "pt": "4265617574792069732074727574682c20747275746820626561757479",
+      "shared_secret": "2e783ad86a1beae03b5749e0f3f5e9bb19cb7eb382f2fb2dd64c99f15ae0661b",
+      "skEm": "57427244f6cc016cddf1c19c8973b4060aa13579b4c067fd5d93a5d74e32a90f",
+      "skRm": "438d8bcef33b89e0e9ae5eb0957c353c25a94584b0dd59c991372a75b43cb661",
+      "skSm": null
+    },
+    {
+      "aad": "436f756e742d30",
+      "base_nonce": "b390052d26b67a5b8a8fcaa4",
+      "ct": "82ffc8c44760db691a07c5627e5fc2c08e7a86979ee79b494a17cc3405446ac2bdb8f265db4a099ed3289ffe19",
+      "enc": "042224f3ea800f7ec55c03f29fc9865f6ee27004f818fcbdc6dc68932c1e52e15b79e264a98f2c535ef06745f3d308624414153b22c7332bc1e691cb4af4d53454",
+      "info": "4f6465206f6e2061204772656369616e2055726e",
+      "key": "19aa8472b3fdc530392b0e54ca17c0f5",
+      "mode": 2,
+      "pkEm": "042224f3ea800f7ec55c03f29fc9865f6ee27004f818fcbdc6dc68932c1e52e15b79e264a98f2c535ef06745f3d308624414153b22c7332bc1e691cb4af4d53454",
+      "pkRm": "04423e363e1cd54ce7b7573110ac121399acbc9ed815fae03b72ffbd4c18b01836835c5a09513f28fc971b7266cfde2e96afe84bb0f266920e82c4f53b36e1a78d",
+      "pkSm": "04a817a0902bf28e036d66add5d544cc3a0457eab150f104285df1e293b5c10eef8651213e43d9cd9086c80b309df22cf37609f58c1127f7607e85f210b2804f73",
+      "psk": null,
+      "psk_id": null,
+      "pt": "4265617574792069732074727574682c20747275746820626561757479",
+      "shared_secret": "d4aea336439aadf68f9348880aa358086f1480e7c167b6ef15453ba69b94b44f",
+      "skEm": "6b8de0873aed0c1b2d09b8c7ed54cbf24fdf1dfc7a47fa501f918810642d7b91",
+      "skRm": "d929ab4be2e59f6954d6bedd93e638f02d4046cef21115b00cdda2acb2a4440e",
+      "skSm": "1120ac99fb1fccc1e8230502d245719d1b217fe20505c7648795139d177f0de9"
+    }
+  ],
+  "link": {
+    "code": "837653",
+    "hello": {
+      "batch": "BB4YUy_UdUwC8wQdnHXOszuD_9gax85P6ILMscmLxYlupGwxHE4v9A3ZajZT5uRURdMt_khuztdcepDGoYiBwKM",
+      "key": "BAeBDql0zqV3PmO4l_N-O-mgnnpf6blxpE0QZawqOpMRY35HpPmUZKD9zkSojsfXA6kYPB0GVS2eLWt2BpSBxXc",
+      "mailbox": "abababababababababababababababababababababababababababababababab",
+      "name": "Phone",
+      "push": {
+        "a": "BQUFBQUFBQUFBQUFBQUFBQ",
+        "k": "BHE1-k_ZOgnc6Yu_aBtL_PUOfA1jVOYq-wv_KjQpYXhl7UwfAt25Aj7lalV-UV1qncZsEfIglg3llDNN9Yh3ZyQ",
+        "u": "https://push.example.com/wpush/v2/abc?x=1"
+      },
+      "sign": "BLBRTEwTVA8jl_VHGfMzLn7zjkKtncCLceZgzha56I0JTn863IiOlE1F1eRZTj--KJGAuxzX_FXRtcfLUBwJylA"
+    },
+    "key": "BFkat3HrvP1tnLkJTRBlKK3Rpp1EwsH2J_CJ7Fi5xhrfn05qvw0EXAxpOjxorXyXynK-ZN70om_s0mPdmKkngPA",
+    "meeting": "f75baafb97749e1d322424e4e3b6d701d16358de399e87dc963c07a7bd50b7a4",
+    "pc": "Ada's désk & more",
+    "relays": [
+      "wss://nos.lol",
+      "ws://127.0.0.1:7000/a"
+    ],
+    "secret": "CAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg",
+    "sender": "BHMQPsMLPM9X2q4I6TU0rvFEo1lAz2u7oSoM98vV1lpk2CyMmenTxF-SRbqbJ5gsmuqOwduUsZxEeVlCwOsiqjI",
+    "text": "nod://link?v=2&k=BFkat3HrvP1tnLkJTRBlKK3Rpp1EwsH2J_CJ7Fi5xhrfn05qvw0EXAxpOjxorXyXynK-ZN70om_s0mPdmKkngPA&s=CAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg&u=BHMQPsMLPM9X2q4I6TU0rvFEo1lAz2u7oSoM98vV1lpk2CyMmenTxF-SRbqbJ5gsmuqOwduUsZxEeVlCwOsiqjI&r=nos.lol,ws%3A%2F%2F127.0.0.1%3A7000%2Fa&n=Ada%27s%20d%C3%A9sk%20%26%20more"
+  },
+  "objects": [
+    {
+      "armored": "-----BEGIN SSH SIGNATURE-----\nAAAA\nBBBB\n-----END SSH SIGNATURE-----\n",
+      "author": [
+        "Ada Lovelace",
+        "ada@example.com",
+        1766480000,
+        "+0530"
+      ],
+      "committer": [
+        "Ada Lovelace",
+        "ada@example.com",
+        1766480000,
+        "+0530"
+      ],
+      "content_key": "61fb2da956c6872a9f32710c18143078d66a6a5b528e8bbbbeaaacd7a5a42460",
+      "extra": [],
+      "kind": "commit",
+      "message": "First commit\n",
+      "parents": [],
+      "raw": "dHJlZSA0YjgyNWRjNjQyY2I2ZWI5YTA2MGU1NGJmOGQ2OTI4OGZiZWU0OTA0CmF1dGhvciBBZGEgTG92ZWxhY2UgPGFkYUBleGFtcGxlLmNvbT4gMTc2NjQ4MDAwMCArMDUzMApjb21taXR0ZXIgQWRhIExvdmVsYWNlIDxhZGFAZXhhbXBsZS5jb20-IDE3NjY0ODAwMDAgKzA1MzAKCkZpcnN0IGNvbW1pdAo",
+      "signed_id": "7878c51855af3a3fb56aba7a670eee87e43e7b13",
+      "subject": "First commit",
+      "tag": null,
+      "target": "4b825dc642cb6eb9a060e54bf8d69288fbee4904"
+    },
+    {
+      "armored": "-----BEGIN SSH SIGNATURE-----\nAAAA\nBBBB\n-----END SSH SIGNATURE-----\n",
+      "author": [
+        "Ada Lovelace",
+        "ada@example.com",
+        1766480000,
+        "+0530"
+      ],
+      "committer": [
+        "Ada Lovelace",
+        "ada@example.com",
+        1766480000,
+        "+0530"
+      ],
+      "content_key": "cdb8ffa2b6b6d14af6c1cb9456e25122f5ae3d70ed3beaf4469495edc819df6d",
+      "extra": [],
+      "kind": "commit",
+      "message": "\n\n  Fix the parser \r\n\nBody line one\nBody line two\n",
+      "parents": [
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      ],
+      "raw": "dHJlZSA0YjgyNWRjNjQyY2I2ZWI5YTA2MGU1NGJmOGQ2OTI4OGZiZWU0OTA0CnBhcmVudCBhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhCmF1dGhvciBBZGEgTG92ZWxhY2UgPGFkYUBleGFtcGxlLmNvbT4gMTc2NjQ4MDAwMCArMDUzMApjb21taXR0ZXIgQWRhIExvdmVsYWNlIDxhZGFAZXhhbXBsZS5jb20-IDE3NjY0ODAwMDAgKzA1MzAKCgoKICBGaXggdGhlIHBhcnNlciANCgpCb2R5IGxpbmUgb25lCkJvZHkgbGluZSB0d28K",
+      "signed_id": "2286dc0731e7c9ac6a58e1bf9a6b113a5f0ee7b2",
+      "subject": "Fix the parser",
+      "tag": null,
+      "target": "4b825dc642cb6eb9a060e54bf8d69288fbee4904"
+    },
+    {
+      "armored": "-----BEGIN SSH SIGNATURE-----\nAAAA\nBBBB\n-----END SSH SIGNATURE-----\n",
+      "author": [
+        "Ada Lovelace",
+        "ada@example.com",
+        1766480000,
+        "+0530"
+      ],
+      "committer": [
+        "Ada Lovelace",
+        "ada@example.com",
+        1766480000,
+        "+0530"
+      ],
+      "content_key": "76cbd46fb370ea60eff9f6e4f7585d0c50b39b5428aa23a3c04429936ee1eb17",
+      "extra": [],
+      "kind": "commit",
+      "message": "",
+      "parents": [
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      ],
+      "raw": "dHJlZSA0YjgyNWRjNjQyY2I2ZWI5YTA2MGU1NGJmOGQ2OTI4OGZiZWU0OTA0CnBhcmVudCBhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhCmF1dGhvciBBZGEgTG92ZWxhY2UgPGFkYUBleGFtcGxlLmNvbT4gMTc2NjQ4MDAwMCArMDUzMApjb21taXR0ZXIgQWRhIExvdmVsYWNlIDxhZGFAZXhhbXBsZS5jb20-IDE3NjY0ODAwMDAgKzA1MzAKCg",
+      "signed_id": "3e4262762ea7fbe6a3fd5f4622952b19436ee666",
+      "subject": "",
+      "tag": null,
+      "target": "4b825dc642cb6eb9a060e54bf8d69288fbee4904"
+    },
+    {
+      "armored": "-----BEGIN SSH SIGNATURE-----\nAAAA\nBBBB\n-----END SSH SIGNATURE-----\n",
+      "author": [
+        "Ada Lovelace",
+        "ada@example.com",
+        1766480000,
+        "+0530"
+      ],
+      "committer": [
+        "Bot",
+        "bot@x",
+        5,
+        "-0000"
+      ],
+      "content_key": "9f6014f01af71be345818d7843d87122ca27c4d1b192e827a4f3bedfb3cdb382",
+      "extra": [
+        "encoding latin-1",
+        "mergetag object aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\ntype commit\ntag v1"
+      ],
+      "kind": "commit",
+      "message": "Merge\n",
+      "parents": [
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "cccccccccccccccccccccccccccccccccccccccc"
+      ],
+      "raw": "dHJlZSA0YjgyNWRjNjQyY2I2ZWI5YTA2MGU1NGJmOGQ2OTI4OGZiZWU0OTA0CnBhcmVudCBhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhCnBhcmVudCBjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjCmF1dGhvciBBZGEgTG92ZWxhY2UgPGFkYUBleGFtcGxlLmNvbT4gMTc2NjQ4MDAwMCArMDUzMApjb21taXR0ZXIgQm90IDxib3RAeD4gNSAtMDAwMAplbmNvZGluZyBsYXRpbi0xCm1lcmdldGFnIG9iamVjdCBhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhCiB0eXBlIGNvbW1pdAogdGFnIHYxCgpNZXJnZQo",
+      "signed_id": "dafcb03323700f62bac0298cd0be614d47c4b69e",
+      "subject": "Merge",
+      "tag": null,
+      "target": "4b825dc642cb6eb9a060e54bf8d69288fbee4904"
+    },
+    {
+      "armored": "-----BEGIN SSH SIGNATURE-----\nAAAA\nBBBB\n-----END SSH SIGNATURE-----\n",
+      "author": [
+        "",
+        "",
+        0,
+        "+0000"
+      ],
+      "committer": [
+        "Ada Lovelace",
+        "ada@example.com",
+        1766480000,
+        "+0530"
+      ],
+      "content_key": "0b6d0b67a4fa6889fd4ee8f340984c4775f67badef82c3d0d92f085e9f006da6",
+      "extra": [],
+      "kind": "commit",
+      "message": "sha256 repo\n",
+      "parents": [],
+      "raw": "dHJlZSBiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiCmF1dGhvciAgPD4gMCArMDAwMApjb21taXR0ZXIgQWRhIExvdmVsYWNlIDxhZGFAZXhhbXBsZS5jb20-IDE3NjY0ODAwMDAgKzA1MzAKCnNoYTI1NiByZXBvCg",
+      "signed_id": "57fe9664a6bb7d14a109dbff58f3b05cc352e27d426a84a2fd79057e5b05b870",
+      "subject": "sha256 repo",
+      "tag": null,
+      "target": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    },
+    {
+      "armored": "-----BEGIN SSH SIGNATURE-----\nAAAA\nBBBB\n-----END SSH SIGNATURE-----\n",
+      "author": [
+        "Ada Lovelace",
+        "ada@example.com",
+        1766480000,
+        "+0530"
+      ],
+      "committer": [
+        "Ada Lovelace",
+        "ada@example.com",
+        1766480000,
+        "+0530"
+      ],
+      "content_key": "41cf8538336ae2842252328d458e08953bf9757bc00d1659373938432cb05209",
+      "extra": [],
+      "kind": "tag",
+      "message": "Release\n",
+      "parents": [],
+      "raw": "b2JqZWN0IGFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWEKdHlwZSBjb21taXQKdGFnIHYyLjAKdGFnZ2VyIEFkYSBMb3ZlbGFjZSA8YWRhQGV4YW1wbGUuY29tPiAxNzY2NDgwMDAwICswNTMwCgpSZWxlYXNlCg",
+      "signed_id": "1fd651833a17c474d51ec6da5662a407b0fc89a6",
+      "subject": "Release",
+      "tag": "v2.0",
+      "target": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    {
+      "armored": "-----BEGIN SSH SIGNATURE-----\nAAAA\nBBBB\n-----END SSH SIGNATURE-----\n",
+      "author": [
+        "Ada Lovelace",
+        "ada@example.com",
+        1766480000,
+        "+0530"
+      ],
+      "committer": [
+        "Ada Lovelace",
+        "ada@example.com",
+        1766480000,
+        "+0530"
+      ],
+      "content_key": "eaf7bb7fbca1eae57bb618ae9bd0b92fbec937bc8cde3eae55f3e00e021159cb",
+      "extra": [],
+      "kind": "commit",
+      "message": "Not UTF-8: ��\n",
+      "parents": [
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      ],
+      "raw": "dHJlZSA0YjgyNWRjNjQyY2I2ZWI5YTA2MGU1NGJmOGQ2OTI4OGZiZWU0OTA0CnBhcmVudCBhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhCmF1dGhvciBBZGEgTG92ZWxhY2UgPGFkYUBleGFtcGxlLmNvbT4gMTc2NjQ4MDAwMCArMDUzMApjb21taXR0ZXIgQWRhIExvdmVsYWNlIDxhZGFAZXhhbXBsZS5jb20-IDE3NjY0ODAwMDAgKzA1MzAKCk5vdCBVVEYtODog__4K",
+      "signed_id": "c7abb94eb443388207af4504689a86dc3d9ec1e6",
+      "subject": "Not UTF-8: ��",
+      "tag": null,
+      "target": "4b825dc642cb6eb9a060e54bf8d69288fbee4904"
+    },
+    {
+      "armored": "-----BEGIN SSH SIGNATURE-----\nAAAA\nBBBB\n-----END SSH SIGNATURE-----\n",
+      "author": [
+        "Ada Lovelace",
+        "ada@example.com",
+        1766480000,
+        "+0530"
+      ],
+      "committer": [
+        "Ada Lovelace",
+        "ada@example.com",
+        1766480000,
+        "+0530"
+      ],
+      "content_key": "99c9a9a0d19b39d8f9ae969c391001e68eac25eb7b1da8fda1e20394846aed1d",
+      "extra": [],
+      "kind": "commit",
+      "message": "Emoji 👨‍👩‍👧 and a‍b‮c\u0007\n",
+      "parents": [
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      ],
+      "raw": "dHJlZSA0YjgyNWRjNjQyY2I2ZWI5YTA2MGU1NGJmOGQ2OTI4OGZiZWU0OTA0CnBhcmVudCBhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhCmF1dGhvciBBZGEgTG92ZWxhY2UgPGFkYUBleGFtcGxlLmNvbT4gMTc2NjQ4MDAwMCArMDUzMApjb21taXR0ZXIgQWRhIExvdmVsYWNlIDxhZGFAZXhhbXBsZS5jb20-IDE3NjY0ODAwMDAgKzA1MzAKCkVtb2ppIPCfkajigI3wn5Gp4oCN8J-RpyBhbmQgYeKAjWLigK5jBwo",
+      "signed_id": "a27c1350405da0c34e25dcadd6f00839fe5da3e1",
+      "subject": "Emoji 👨‍👩‍👧 and a‍b‮c\u0007",
+      "tag": null,
+      "target": "4b825dc642cb6eb9a060e54bf8d69288fbee4904"
+    }
+  ],
+  "refused": [
+    "aGVsbG8",
+    "dHJlZSA0YjgyNWRjNjQyY2I2ZWI5YTA2MGU1NGJmOGQ2OTI4OGZiZWU0OTA0CmF1dGhvciBBZGEgTG92ZWxhY2UgPGFkYUBleGFtcGxlLmNvbT4gMTc2NjQ4MDAwMCArMDUzMApjb21taXR0ZXIgQWRhIExvdmVsYWNlIDxhZGFAZXhhbXBsZS5jb20-IDE3NjY0ODAwMDAgKzA1MzAK",
+    "dHJlZSA0YjgyNWRjNjQyY2I2ZWI5YTA2MGU1NGJmOGQ2OTI4OGZiZWU0OTA0CmF1dGhvciBBZGEgTG92ZWxhY2UgPGFkYUBleGFtcGxlLmNvbT4gMTc2NjQ4MDAwMCArMDUzMAoKbm8gY29tbWl0dGVyCg",
+    "dHJlZSA0YjgyNWRjNjQyY2I2ZWI5YTA2MGU1NGJmOGQ2OTI4OGZiZWU0OTA0CmF1dGhvciBBZGEgTG92ZWxhY2UgPGFkYUBleGFtcGxlLmNvbT4gMTc2NjQ4MDAwMCArMDUzMApjb21taXR0ZXIgQWRhIExvdmVsYWNlIDxhZGFAZXhhbXBsZS5jb20-IDE3NjY0ODAwMDAgKzA1MzAKcGFyZW50IGFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWEKCmxhdGUgcGFyZW50Cg",
+    "dHJlZSA0YjgyNWRjNjQyY2I2ZWI5YTA2MGU1NGJmOGQ2OTI4OGZiZWU0OTA0CmF1dGhvciBBZGEgTG92ZWxhY2UgPGFkYUBleGFtcGxlLmNvbT4gMTc2NjQ4MDAwMCArMDUzMApjb21taXR0ZXIgQWRhIExvdmVsYWNlIDxhZGFAZXhhbXBsZS5jb20-IDE3NjY0ODAwMDAgKzA1MzAKZ3Bnc2lnIHgKCnNpZ25lZCBhbHJlYWR5Cg",
+    "dHJlZSA0YjgyNWRjNjQyY2I2ZWI5YTA2MGU1NGJmOGQ2OTI4OGZiZWU0OTA0CmF1dGhvciBBZGEgTG92ZWxhY2UgPGFkYUBleGFtcGxlLmNvbT4gMTc2NjQ4MDAwMCArMDUzMApjb21taXR0ZXIgQWRhIExvdmVsYWNlIDxhZGFAZXhhbXBsZS5jb20-IDE3NjY0ODAwMDAgKzA1MzAKCmEgemVybyAAIGJ5dGUK",
+    "dHJlZSA0YjgyNWRjNjQyY2I2ZWI5YTA2MGU1NGJmOGQ2OTI4OGZiZWU0OTA0CmF1dGhvciBBZGEgYWRhQGV4YW1wbGUuY29tIDEgKzAwMDAKY29tbWl0dGVyIEFkYSBMb3ZlbGFjZSA8YWRhQGV4YW1wbGUuY29tPiAxNzY2NDgwMDAwICswNTMwCgpubyBicmFja2V0cwo",
+    "dHJlZSA0YjgyNWRjNjQyY2I2ZWI5YTA2MGU1NGJmOGQ2OTI4OGZiZWU0OTA0CmF1dGhvciBBZGEgPGE-IHNvb24gKzAwMDAKY29tbWl0dGVyIEFkYSBMb3ZlbGFjZSA8YWRhQGV4YW1wbGUuY29tPiAxNzY2NDgwMDAwICswNTMwCgpubyB0aW1lCg",
+    "dHJlZSA0YjgyNWRjNjQyY2I2ZWI5YTA2MGU1NGJmOGQ2OTI4OGZiZWU0OTA0CmF1dGhvciBBZGEgPGE-IDEgKzAwMDAwCmNvbW1pdHRlciBBZGEgTG92ZWxhY2UgPGFkYUBleGFtcGxlLmNvbT4gMTc2NjQ4MDAwMCArMDUzMAoKbG9uZyB6b25lCg",
+    "dHJlZSA0YjgyNWRjNjQyY2I2ZWI5YTA2MGU1NGJmOGQ2OTI4OGZiZWU0OTA0CnBhcmVudCBiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiYmJiCmF1dGhvciBBZGEgTG92ZWxhY2UgPGFkYUBleGFtcGxlLmNvbT4gMTc2NjQ4MDAwMCArMDUzMApjb21taXR0ZXIgQWRhIExvdmVsYWNlIDxhZGFAZXhhbXBsZS5jb20-IDE3NjY0ODAwMDAgKzA1MzAKCm1peGVkIHNpemVzCg",
+    "dHJlZSA0QjgyNURDNjQyQ0I2RUI5QTA2MEU1NEJGOEQ2OTI4OEZCRUU0OTA0CmF1dGhvciBBZGEgTG92ZWxhY2UgPGFkYUBleGFtcGxlLmNvbT4gMTc2NjQ4MDAwMCArMDUzMApjb21taXR0ZXIgQWRhIExvdmVsYWNlIDxhZGFAZXhhbXBsZS5jb20-IDE3NjY0ODAwMDAgKzA1MzAKCnVwcGVyIGNhc2UK",
+    "IHRyZWUgNGI4MjVkYzY0MmNiNmViOWEwNjBlNTRiZjhkNjkyODhmYmVlNDkwNAphdXRob3IgQWRhIExvdmVsYWNlIDxhZGFAZXhhbXBsZS5jb20-IDE3NjY0ODAwMDAgKzA1MzAKY29tbWl0dGVyIEFkYSBMb3ZlbGFjZSA8YWRhQGV4YW1wbGUuY29tPiAxNzY2NDgwMDAwICswNTMwCgpzdGFydHMgd2l0aCBhIHNwYWNlCg",
+    "b2JqZWN0IGFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWEKdHlwZSBjb21taXQKdGFnIHYxCnRhZ2dlciBBZGEgTG92ZWxhY2UgPGFkYUBleGFtcGxlLmNvbT4gMTc2NjQ4MDAwMCArMDUzMApuZXcgeAoKdW5rbm93biBoZWFkZXIK"
+  ],
+  "relays": {
+    "addresses": [
+      {
+        "in": "wss://nos.lol",
+        "out": "wss://nos.lol"
+      },
+      {
+        "in": "nos.lol/",
+        "out": "wss://nos.lol"
+      },
+      {
+        "in": " wss://relay.example.com:443/a ",
+        "out": "wss://relay.example.com:443/a"
+      },
+      {
+        "in": "ws://127.0.0.1:9",
+        "out": "ws://127.0.0.1:9"
+      },
+      {
+        "in": "ws://nos.lol",
+        "out": null
+      },
+      {
+        "in": "http://nos.lol",
+        "out": null
+      },
+      {
+        "in": "localhost",
+        "out": null
+      },
+      {
+        "in": "",
+        "out": null
+      },
+      {
+        "in": "wss://",
+        "out": null
+      },
+      {
+        "in": "nos.lol?x=1",
+        "out": null
+      },
+      {
+        "in": "wss://a.b/~x%20",
+        "out": "wss://a.b/~x%20"
+      }
+    ],
+    "listen": "[\"REQ\",\"in\",{\"kinds\":[24641],\"#p\":[\"2222222222222222222222222222222222222222222222222222222222222222\"]}]",
+    "publish": "[\"EVENT\",{\"id\":\"0000000000000000000000000000000000000000000000000000000000000000\",\"pubkey\":\"1111111111111111111111111111111111111111111111111111111111111111\",\"created_at\":1766480000,\"kind\":24641,\"tags\":[[\"p\",\"2222222222222222222222222222222222222222222222222222222222222222\"]],\"content\":\"aGk=\",\"sig\":\"33333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333\"}]"
+  },
+  "sealed": {
+    "answer": "BJdSf0q2l2-COz5ur2TUY0ZSSGPe_EryxANXbFRzJdW8gpZwSZXY5ZdfutWFF_1nw1DlYKvEfI4BkrI3RJdOmjP_mzx3yegW83rD1XUeCEMAyNYVvP97bD2fgkA6oo4u2p7Z4OmakFrF2DK13cJydDPSidMJj_uYH9Y5BvyYe7eaGYQXq2cdPF4eLjFx9nS5MrUllpI3QxUt8awz-LGUMRmTzN8SnVsLhf756hJPhDALcQFeexKQZwY19koPZYKJ-Ljbwj2B1khpWobUbIa3m0W_ErEmUHJ9FjxI1BtHfgczhbVX",
+    "auth": "BQUFBQUFBQUFBQUFBQUFBQ",
+    "browser": [
+      "CQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQk",
+      "BHE1-k_ZOgnc6Yu_aBtL_PUOfA1jVOYq-wv_KjQpYXhl7UwfAt25Aj7lalV-UV1qncZsEfIglg3llDNN9Yh3ZyQ"
+    ],
+    "hello": "BEZsxpdYaWbiYyCXgtQfCZThWyvPlOm2jAeiE04Tf1SHWqF6awiHmlHZyb3WnkSgSU0SBURJUwTU6IR5boxF63vYVYF-tgS_IzkZviOkFYRMcE_XHNKWP59wHLljd_0-iv8uUhCi2NF7UVXLPdOJ0pszKeBfe98wX3pathYSmCOj-LhoSSA6VUGKD-KG-jxPv6vooxvYCRxJDcXKVGybf70Lzu2WRuo85irdIB4PYfSYBm0xOJ3W4XOZoqvxVo5Juzyl4NLydVndSr_P_tatbN4EZofw65ZTJlpw8uQ-02wUNUzWGFMGKMNNsIqYC3xOHdFnd43sz77Ad8VvxLyYpcYO-kZggBD9ycUr25oDM0EPNvhM5NeRyuGheRDDdzQh9dg_S5dtIJ9HL5GzAKXAy7WdNvtIWd2rvP8rvSIcALjKcp6jKSUMyQhSCi_vhb3SYHQD1vi-uPd1vjlK2sWvIqE8wIg3geYEEUWA-fWVtOEBL75XKPuJPV7ews-DP3c9qtK_1evcYUp50L3UytPVvWZoRGeTHhc5X3cOJxoUsTYlxLUJaWCe3KIng6cXBcexsbUIcxzRsHoRL-yz2vVh_OPRXBvbrtPrzY4r4GsT67Mo0yjSzKepndoYxHlGgt0RBdJn2iMJDmi8VY9_aX3Hj8CGQ4kVFkg5VzWpdWR6pgvYTJDa1iSu6nNwLfH1g4CarrbICo1_6Q_eTrO-g6u_SFplyvQuKPoh7pN2AC4B8DIGIa0i-IzQ8dfXAI1lcmLVT2vUOIcYqbTGupWHN3i4IKjpK4BehmVNJInUSND2rpGyVaJDg5txTaQUo2ZheOMC1d7dEhnKuXUDhcEZMM15LX94MI4qoDw",
+    "pc": [
+      "AwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM",
+      "BFkat3HrvP1tnLkJTRBlKK3Rpp1EwsH2J_CJ7Fi5xhrfn05qvw0EXAxpOjxorXyXynK-ZN70om_s0mPdmKkngPA"
+    ],
+    "phone": [
+      "BQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQU",
+      "BAeBDql0zqV3PmO4l_N-O-mgnnpf6blxpE0QZawqOpMRY35HpPmUZKD9zkSojsfXA6kYPB0GVS2eLWt2BpSBxXc"
+    ],
+    "push": "ylLs8b2MEVTM7XGC4_Vv-AAAEABBBC0pkoMT7mS0eoXXI_F4ldB-PDNDst41GiolMtvezX3Dy59Nl7PIg5A10lvbnQ-vxzWE2YkgQ9QILcQHooimXWLJoJa6HuXvsAe_W9SDS54UIN2PQNyqNA",
+    "request": "BO7UfGSlhS_cSJ0wY8i0-yh1ft87OygWok0WdcZ-KlK1DK7osWxbaQRKaOjDMxRWvVsXrGpvS-kVd9-Nw6vsYqCJ57qScMBjRNz_6TeGSnMNWvHtPj5iUxNXrVJDbaS-XDK-h9DCU9_yafrqiEJx4_RqQ2ACHwU8blMHKD0G08oaaQ3lU0Ruvk2z1zFsYSfWY0eZtT4bkDmi6bXSxaslGpH3Zho89JYRcfFeEZYDiNBULIpNDgMbWDvJUlFgbl6m8vPeC9aBEVVQDfDfNeaN8PaGyu-214FRUH84GVpcfDR7xaOPfiUQ2unNBMt2Dt7zW0ACW2u_HMztb1eH_kfVEJtbRpKJA3T6QJ-h3BJX3bQefEr1UplhF-Hv1SoQVVr_I_xEwotvxda9XMFnIblILuw_f9DICWjguF53vd9KLpDozXKkhBQ8UwpfFugNsFmHoYL3pfQaVwHMGxyCKr-rniMzQ2vqXtUirdBAQdI7ywpAFt7eRJzBCWRONj6RJV3cOpyMhCIqzftgf3xqEWKrjXENEie-eq_yrNjej8vbMAp07AkmKhSgO_RhwxDZeKjs1cP6h8J7KaaoecMeAnWyQXSE2Nmp9wYtebNWM9sYqQ3DU56bYiORhJ8Vms2rf2Y4WPhFuh9VeWqGBL_9Jev0N6P7pRXLHhvfe2Ps87b69H62aUyUciarNueSWfVlwc3xevE2nYWV-upA_wCF7If9-KKOB14txvRrZX1NpZcuFWlRxPD2RKnUdTYr_9mHBH8DCFjYV3WMez8S6OT4vojY_OEJg6bqcVox4l8VVHX--uvs8ttW4gzz5MHtQ8s6pmKyadKviP9AncZO-JwnFSrIHuhcNoPqDh5r3AJjBZjl2MsEZKO_6N52IfLldtxbrwGLqnAqnt0xs0xZWMEe2eOx8gqsIDfa9kFH_O0bPtSPlW8RFJCrxRqnC7HT1wDbW8PnZmoNFYBCBydlQgtPqZezBP8umXfG3ZMOh8zcIv20uDhADHVtLEaig8-gOOGP"
+  },
+  "sshsig": {
+    "fingerprint": "SHA256:ZV2bFitY8/5t39DITy20N/r8HKhvJ0slnPrrTbvzAcQ",
+    "line": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBB4YUy/UdUwC8wQdnHXOszuD/9gax85P6ILMscmLxYlupGwxHE4v9A3ZajZT5uRURdMt/khuztdcepDGoYiBwKM=",
+    "message": "YSBtZXNzYWdl",
+    "public": "BB4YUy_UdUwC8wQdnHXOszuD_9gax85P6ILMscmLxYlupGwxHE4v9A3ZajZT5uRURdMt_khuztdcepDGoYiBwKM",
+    "signatures": [
+      {
+        "armored": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAAGgAAAATZWNkc2Etc2hhMi1uaXN0cDI1NgAAAAhuaXN0cDI1NgAAAE\nEEHhhTL9R1TALzBB2cdc6zO4P/2BrHzk/ogsyxyYvFiW6kbDEcTi/0DdlqNlPm5FRF0y3+\nSG7O11x6kMahiIHAowAAAANnaXQAAAAAAAAABnNoYTUxMgAAAGMAAAATZWNkc2Etc2hhMi\n1uaXN0cDI1NgAAAEgAAAAgEREREREREREREREREREREREREREREREREREREREREREAAAAg\nERERERERERERERERERERERERERERERERERERERERERE=\n-----END SSH SIGNATURE-----\n",
+        "raw": "EREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREQ"
+      },
+      {
+        "armored": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAAGgAAAATZWNkc2Etc2hhMi1uaXN0cDI1NgAAAAhuaXN0cDI1NgAAAE\nEEHhhTL9R1TALzBB2cdc6zO4P/2BrHzk/ogsyxyYvFiW6kbDEcTi/0DdlqNlPm5FRF0y3+\nSG7O11x6kMahiIHAowAAAANnaXQAAAAAAAAABnNoYTUxMgAAAGUAAAATZWNkc2Etc2hhMi\n1uaXN0cDI1NgAAAEoAAAAhAJGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRAAAA\nIQCRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkQ==\n-----END SSH SIGNATURE-----\n",
+        "raw": "kZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkZGRkQ"
+      },
+      {
+        "armored": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAAGgAAAATZWNkc2Etc2hhMi1uaXN0cDI1NgAAAAhuaXN0cDI1NgAAAE\nEEHhhTL9R1TALzBB2cdc6zO4P/2BrHzk/ogsyxyYvFiW6kbDEcTi/0DdlqNlPm5FRF0y3+\nSG7O11x6kMahiIHAowAAAANnaXQAAAAAAAAABnNoYTUxMgAAAGAAAAATZWNkc2Etc2hhMi\n1uaXN0cDI1NgAAAEUAAAAdMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMAAAAgAIAz\nMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzM=\n-----END SSH SIGNATURE-----\n",
+        "raw": "AAAAMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMAgDMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMw"
+      }
+    ],
+    "to_sign": "U1NIU0lHAAAAA2dpdAAAAAAAAAAGc2hhNTEyAAAAQDXWVeHHuoQZ_rBRDf_JU8Nuh7XDXean0DIRiXoNTjUlFWJiX7cfuinq0UU78oZdAP9mjw-YAxg2eyMD-Bw6eiY"
+  },
+  "visible": [
+    {
+      "in": "plain text\twith a tab\nand a line",
+      "out": "plain text\twith a tab\nand a line"
+    },
+    {
+      "in": "windows\r\nline and a lone\rreturn",
+      "out": "windows\nline and a lone[U+000D]return"
+    },
+    {
+      "in": "rtl ‮gnp.exe and ⁦isolate⁩",
+      "out": "rtl [U+202E]gnp.exe and [U+2066]isolate[U+2069]"
+    },
+    {
+      "in": "zero​width ﻿mark ­hyphen ㅤfiller",
+      "out": "zero[U+200B]width [U+FEFF]mark [U+00AD]hyphen [U+3164]filler"
+    },
+    {
+      "in": "family 👨‍👩 but a‍b and ‍start",
+      "out": "family 👨‍👩 but a[U+200D]b and [U+200D]start"
+    },
+    {
+      "in": "tag 󠁁󠁿 bell\u0007 del nel",
+      "out": "tag [U+E0041][U+E007F] bell[U+0007] del[U+007F] nel[U+0085]"
+    },
+    {
+      "in": "variation ❤️ stays",
+      "out": "variation ❤️ stays"
+    }
+  ]
+}

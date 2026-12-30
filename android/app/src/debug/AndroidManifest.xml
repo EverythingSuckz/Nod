@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Debug builds only: ways to link and to deliver a request without a camera or a real push. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:label="Nod debug"
+        android:networkSecurityConfig="@xml/debug_network"
+        tools:replace="android:label">
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data
+                    android:host="link"
+                    android:scheme="nod" />
+            </intent-filter>
+        </activity>
+
+        <receiver
+            android:name=".DebugPushReceiver"
+            android:exported="true" />
+    </application>
+
+</manifest>

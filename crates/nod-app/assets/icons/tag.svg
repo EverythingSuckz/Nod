@@ -1,0 +1,21 @@
+<!-- @license lucide-static v0.469.0 - ISC, tag. The corner is left free for a badge. -->
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.75"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <mask id="corner" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+    <path fill="#fff" stroke="none" d="M0 0h24v24H0z" />
+    <circle cx="19.2" cy="19.2" r="8.4" fill="#000" stroke="none" />
+  </mask>
+  <g mask="url(#corner)">
+    <path d="M11.586 2.586A2 2 0 0 0 10.172 2H4a2 2 0 0 0-2 2v6.172a2 2 0 0 0 .586 1.414l7.704 7.704a2.426 2.426 0 0 0 3.42 0l5.58-5.58a2.426 2.426 0 0 0 0-3.42z" />
+    <circle cx="7" cy="7" r=".6" fill="currentColor" />
+  </g>
+</svg>

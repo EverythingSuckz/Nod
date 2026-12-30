@@ -1,0 +1,19 @@
+[package]
+name = "nod-sign"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+nod-core = { path = "../nod-core" }
+nod-windows = { path = "../nod-windows" }
+anyhow.workspace = true
+
+[dev-dependencies]
+nod-core = { path = "../nod-core", features = ["test-support"] }
+nod-protocol = { path = "../nod-protocol" }
+serde_json.workspace = true
+
+[lints]
+workspace = true
